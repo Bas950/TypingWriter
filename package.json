@@ -12,7 +12,7 @@
 	},
 	"devDependencies": {
 		"@babel/core": "^7.29.19",
-		"@babel/preset-env": "^7.29.17",
+		"@babel/preset-env": "^7.29.20",
 		"@types/jest": "^27.5.0",
 		"@types/node": "^17.0.43",
 		"babel-jest": "^27.5.1",
